@@ -223,7 +223,7 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"Besök http://lxde.org för närmare information.\n"
+"Besök http://lxde.org/ för mer information.\n"
 "\n"
 
 #: ../src/input-button.c:147
@@ -737,7 +737,7 @@ msgstr "Formatkod: läs man 3 strftime; %n för radbrytning"
 
 #: ../plugins/dclock.c:438
 msgid "Action when clicked (default: display calendar)"
-msgstr "Händelse vid klick (standardläge är att visa kalendern)"
+msgstr "Åtgärd vid klick (standard: visa kalendern)"
 
 #: ../plugins/dclock.c:440
 msgid "Tooltip only"
@@ -1678,7 +1678,7 @@ msgid ""
 "%sCharge full:\t\t\t%5d mAh"
 msgstr ""
 "\n"
-"%sFull laddningskapacitet:\t\t%5d mAh"
+"%sFull laddningskapacitet:\t\t\t%5d mAh"
 
 #: ../plugins/batt/batt.c:217
 #, c-format
@@ -1788,11 +1788,11 @@ msgstr "Visa NumLock"
 
 #: ../plugins/kbled/kbled.c:207
 msgid "Show ScrollLock"
-msgstr "Visa ScrollLock"
+msgstr "Visa Scroll Lock"
 
 #: ../plugins/kbled/kbled.c:235
 msgid "Indicators for CapsLock, NumLock, and ScrollLock keys"
-msgstr "Indikatorer för tangenterna CapsLock, NumLock och ScrollLock"
+msgstr "Indikatorer för tangenterna Caps Lock, Num Lock och Scroll Lock"
 
 #: ../plugins/indicator/indicator.c:694
 msgid "No Indicators"
@@ -1906,7 +1906,7 @@ msgstr "Platsen \"%s\" hittades ej!"
 
 #: ../plugins/weather/weatherwidget.c:1075
 msgid "Preferences"
-msgstr "Egenskaper"
+msgstr "Inställningar"
 
 #: ../plugins/weather/weatherwidget.c:1081
 msgid "Refresh"
@@ -2148,7 +2148,7 @@ msgstr "Yahoo! Weather"
 
 #: ../plugins/weather/openweathermap.c:472
 msgid "Mph"
-msgstr "mph"
+msgstr "Mph"
 
 #: ../plugins/weather/openweathermap.c:472
 msgid "m/s"
