@@ -331,7 +331,7 @@ msgstr "Blinka när fönster kräver uppmärksamhet"
 
 #: ../data/ui/launchtaskbar.glade.h:14
 msgid "Combine multiple application windows into a single button"
-msgstr "Kombinerar flera applikationsfönster till en gemensam knapp"
+msgstr "Samla flera programfönster under en knapp"
 
 #: ../data/ui/launchtaskbar.glade.h:15
 msgid "Disable enlargement for small task icons"
@@ -2156,7 +2156,7 @@ msgstr "m/s"
 
 #: ../plugins/weather/openweathermap.c:642
 msgid "m"
-msgstr ""
+msgstr "m"
 
 #: ../plugins/weather/openweathermap.c:1058
 msgid "OpenWeatherMap"
