@@ -577,7 +577,7 @@ msgstr "<b>Ange huvudsakliga program</b>"
 
 #: ../data/ui/panel-pref.glade.h:40
 msgid "Make window managers treat the panel as dock"
-msgstr "Låt fönsterhanterarna behandla panelen som en docka"
+msgstr "Låt fönsterhanterarna behandla panelen som en dockningspanel"
 
 #: ../data/ui/panel-pref.glade.h:41
 msgid "Reserve space, and not covered by maximized windows"
