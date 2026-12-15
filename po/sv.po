@@ -16,22 +16,21 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Pootle 2.8\n"
-"X-Pootle-Revision: 0\n"
-"X-Pootle-Path: /sv/lxpanel/po/sv.po\n"
 "X-POOTLE-MTIME: 1498474976.967687\n"
+"X-Pootle-Path: /sv/lxpanel/po/sv.po\n"
+"X-Pootle-Revision: 0\n"
 
 #: ../src/configurator.c:149
 msgid ""
 "Space reservation is not available for this panel because there is another "
 "monitor beyond this edge and reservation would cover it if enabled."
 msgstr ""
-"Utrymme kan inte reserveras för den här panelen eftersom det finns en annan "
-"bildskärm utanför den här kanten och reserveras utrymmet skulle det påverka "
-"bildskärmen."
+"Utrymme kan inte reserveras för panelen eftersom det finns en annan skärm "
+"bortom den här kanten som då skulle täckas."
 
 #: ../src/configurator.c:635
 msgid "Currently loaded plugins"
-msgstr "Laddade instick"
+msgstr "Inlästa insticksmoduler"
 
 #: ../src/configurator.c:644
 msgid "Stretch"
@@ -39,15 +38,15 @@ msgstr "Sträck ut"
 
 #: ../src/configurator.c:782
 msgid "Add plugin to panel"
-msgstr "Lägg till instick till panel"
+msgstr "Lägg till insticksmodul i panelen"
 
 #: ../src/configurator.c:810
 msgid "Available plugins"
-msgstr "Tillgängliga instick"
+msgstr "Tillgängliga insticksmoduler"
 
 #: ../src/configurator.c:1430
 msgid "Logout command is not set"
-msgstr "Utloggningskommando skickades inte"
+msgstr "Utloggningskommandot har inte angetts"
 
 #: ../src/configurator.c:1498
 msgid "Select a directory"
@@ -154,7 +153,7 @@ msgstr "Upptill"
 
 #: ../src/panel.c:1779 ../data/ui/panel-pref.glade.h:11
 msgid "Bottom"
-msgstr "Nedtilld"
+msgstr "Nedtill"
 
 #: ../src/plugin.c:347
 msgid "No file manager is configured."
@@ -177,9 +176,9 @@ msgid "Logout"
 msgstr "Logga ut"
 
 #: ../src/main.c:323
-#, fuzzy, c-format
+#, c-format
 msgid "lxpanel %s - lightweight GTK+ panel for UNIX desktops\n"
-msgstr "lxpanel %s - lättviktig GTK2+-panel för UNIX-skrivbord\n"
+msgstr "lxpanel %s - resurssnål GTK+-panel för UNIX-skrivbord\n"
 
 #: ../src/main.c:324
 #, c-format
@@ -229,15 +228,15 @@ msgstr ""
 
 #: ../src/input-button.c:147
 msgid "LeftBtn"
-msgstr "VänsterKlick"
+msgstr "Vänsterknapp"
 
 #: ../src/input-button.c:150
 msgid "MiddleBtn"
-msgstr "MittKlick"
+msgstr "Mittknapp"
 
 #: ../src/input-button.c:153
 msgid "RightBtn"
-msgstr "HögerKlick"
+msgstr "Högerknapp"
 
 #: ../src/input-button.c:156
 #, c-format
@@ -273,7 +272,6 @@ msgid "Spacer"
 msgstr "Tomrum"
 
 #: ../src/space.c:396 ../plugins/batt/batt.c:740
-#, fuzzy
 #| msgid "Size"
 msgctxt "Width"
 msgid "Size"
@@ -285,11 +283,11 @@ msgstr "Reservera utrymme"
 
 #: ../data/ui/launchtaskbar.glade.h:1 ../plugins/launchtaskbar.c:2502
 msgid "Application Launch and Task Bar"
-msgstr "Programstartspanel"
+msgstr "Programstartare och aktivitetsfält"
 
 #: ../data/ui/launchtaskbar.glade.h:3
 msgid "<b>Mode:</b>"
-msgstr "<b>Läge</b>"
+msgstr "<b>Läge:</b>"
 
 #: ../data/ui/launchtaskbar.glade.h:4
 msgid "Launchers"
@@ -313,7 +311,7 @@ msgstr "Platta knappar"
 
 #: ../data/ui/launchtaskbar.glade.h:9
 msgid "Show square brackets around the names of minimized windows"
-msgstr ""
+msgstr "Visa hakparenteser runt namnen på minimerade fönster"
 
 #: ../data/ui/launchtaskbar.glade.h:10
 msgid "Show windows from all desktops"
@@ -341,7 +339,7 @@ msgstr "Avaktivera förstoring för små ikoner"
 
 #: ../data/ui/launchtaskbar.glade.h:16
 msgid "Show task icons smaller than rest of panel icons"
-msgstr ""
+msgstr "Visa aktivitetsikoner mindre än övriga panelikoner"
 
 #: ../data/ui/launchtaskbar.glade.h:17
 msgid "Maximum width of task button"
@@ -406,7 +404,7 @@ msgstr "Allmänt"
 
 #: ../data/ui/netstatus.glade.h:11
 msgid "<b>Internet Protocol (IPv4)</b>"
-msgstr "<b>Internet Protokoll (IPv4)</b>"
+msgstr "<b>Internetprotokoll (IPv4)</b>"
 
 #: ../data/ui/netstatus.glade.h:12
 msgid "Address:"
@@ -427,7 +425,7 @@ msgstr "Nätmask:"
 
 #: ../data/ui/netstatus.glade.h:16
 msgid "<b>Internet Protocol (IPv6)</b>"
-msgstr "<b>Internet Protokoll (IPv6)</b>"
+msgstr "<b>Internetprotokoll (IPv6)</b>"
 
 #: ../data/ui/netstatus.glade.h:17
 msgid "Scope:"
@@ -543,7 +541,6 @@ msgid "Custom color"
 msgstr "Alternativ färg"
 
 #: ../data/ui/panel-pref.glade.h:32
-#, fuzzy
 #| msgid "Size"
 msgctxt "Font"
 msgid "Size"
@@ -559,7 +556,7 @@ msgstr "Utseende"
 
 #: ../data/ui/panel-pref.glade.h:35
 msgid "Panel Applets"
-msgstr "Panelapplet"
+msgstr "Panelens småprogram"
 
 #: ../data/ui/panel-pref.glade.h:36
 msgid "Logout Command:"
@@ -567,7 +564,7 @@ msgstr "Utlogningskommando:"
 
 #: ../data/ui/panel-pref.glade.h:37
 msgid "Terminal Emulator:"
-msgstr "Terminalemultor:"
+msgstr "Terminalemulator:"
 
 #: ../data/ui/panel-pref.glade.h:38
 msgid "File Manager:"
@@ -580,7 +577,7 @@ msgstr "<b>Ange huvudsakliga program</b>"
 
 #: ../data/ui/panel-pref.glade.h:40
 msgid "Make window managers treat the panel as dock"
-msgstr "Låt fönsterhanteraren hantera panelen som en dockningslist"
+msgstr "Låt fönsterhanterarna behandla panelen som en docka"
 
 #: ../data/ui/panel-pref.glade.h:41
 msgid "Reserve space, and not covered by maximized windows"
@@ -656,7 +653,7 @@ msgstr "Lägg till i programstartare"
 
 #: ../plugins/launchtaskbar.c:2005
 msgid "Rem_ove from Launcher"
-msgstr "Ta bort från panel"
+msgstr "Ta bort från programstartaren"
 
 #: ../plugins/launchtaskbar.c:2007
 msgid "_New Instance"
@@ -667,17 +664,17 @@ msgid "Bar with buttons to launch application"
 msgstr "Panel med knappar för att starta program"
 
 #: ../plugins/launchtaskbar.c:2483
-#, fuzzy
 msgid ""
 "Taskbar shows all opened windows and allows to iconify them, shade or get "
 "focus"
 msgstr ""
-"Aktivitetspanelen visar alla öppnade fönster och möjliggör minimering, "
-"upprullning eller att sätta fokus på dem"
+"Aktivitetspanelen visar alla öppna fönster och låter dig minimera, rulla upp"
+" eller fokusera dem"
 
 #: ../plugins/launchtaskbar.c:2503
 msgid "Bar with buttons to launch application and/or show all opened windows"
-msgstr "Panel med knappar för att starta program eller visa alla öppna fönster"
+msgstr ""
+"Panel med knappar för att starta program och/eller visa alla öppna fönster"
 
 #: ../plugins/task-button.c:352
 msgid "_Raise"
@@ -772,7 +769,7 @@ msgstr "Ikon"
 
 #: ../plugins/menu.c:998
 msgid "Application Menu"
-msgstr "Applikationsmeny"
+msgstr "Programmeny"
 
 #: ../plugins/separator.c:73
 msgid "Separator"
@@ -789,11 +786,11 @@ msgstr ""
 
 #: ../plugins/pager.c:229 ../plugins/pager.c:245
 msgid "Desktop Pager"
-msgstr "Hanterare för skrivbord"
+msgstr "Skrivbordsväxlare"
 
 #: ../plugins/pager.c:230 ../plugins/pager.c:246
 msgid "Simple pager plugin"
-msgstr "Enkel skrivbordshanterare"
+msgstr "Enkel insticksmodul för skrivbordsväxling"
 
 #: ../plugins/tray.c:691
 msgid "System Tray"
@@ -822,11 +819,11 @@ msgstr "Id"
 
 #: ../plugins/xkb/xkb-plugin.c:757
 msgid "Select Layout Change Type"
-msgstr "Ange typ av tangentupplägsbyte"
+msgstr "Välj typ av byte av tangentbordslayout"
 
 #: ../plugins/xkb/xkb-plugin.c:931
 msgid "Add Keyboard Layout"
-msgstr "Lägg till tangentbordsupplägg"
+msgstr "Lägg till tangentbordslayout"
 
 #: ../plugins/xkb/xkb-plugin.c:955 ../plugins/xkb/xkb-plugin.c:1346
 msgid "Flag"
@@ -834,11 +831,11 @@ msgstr "Flagga"
 
 #: ../plugins/xkb/xkb-plugin.c:960 ../plugins/xkb/xkb-plugin.c:1350
 msgid "Layout"
-msgstr "Upplägg"
+msgstr "Layout"
 
 #: ../plugins/xkb/xkb-plugin.c:1256 ../plugins/xkb/xkb-plugin.c:1591
 msgid "Keyboard Layout Handler"
-msgstr "Hanterare för tangentbordsupplägg"
+msgstr "Hanterare för tangentbordslayouter"
 
 #: ../plugins/xkb/xkb-plugin.c:1279
 msgid "Keyboard Model"
@@ -846,7 +843,7 @@ msgstr "Tangentbordsmodell"
 
 #: ../plugins/xkb/xkb-plugin.c:1300
 msgid "Keyboard Layouts"
-msgstr "Tangentbordsupplägg"
+msgstr "Tangentbordslayouter"
 
 #: ../plugins/xkb/xkb-plugin.c:1354
 msgid "Variant"
@@ -854,7 +851,7 @@ msgstr "Variant"
 
 #: ../plugins/xkb/xkb-plugin.c:1363
 msgid "Keyboard Layout Options"
-msgstr "Alternativ för att byta upplägg"
+msgstr "Alternativ för tangentbordslayout"
 
 #: ../plugins/xkb/xkb-plugin.c:1384
 msgid "Advanced setxkbmap Options"
@@ -866,7 +863,7 @@ msgstr "Återställ _inte existerande alternativ"
 
 #: ../plugins/xkb/xkb-plugin.c:1410
 msgid "Keep _system layouts"
-msgstr "Behåll _systemupplägg"
+msgstr "Behåll _systemets layouter"
 
 #: ../plugins/xkb/xkb-plugin.c:1419
 msgid "Per Window Settings"
@@ -874,11 +871,11 @@ msgstr "Inställningar per fönster"
 
 #: ../plugins/xkb/xkb-plugin.c:1431
 msgid "_Remember layout for each window"
-msgstr "_Kom ihåg tangentbordsuppsättning för varje fönster"
+msgstr "_Kom ihåg layout för varje fönster"
 
 #: ../plugins/xkb/xkb-plugin.c:1440
 msgid "Show Layout as"
-msgstr "Visa upplägg som"
+msgstr "Visa layout som"
 
 #: ../plugins/xkb/xkb-plugin.c:1503
 msgid "Custom Image"
@@ -894,12 +891,13 @@ msgstr "Ikonstorlek i panel"
 
 #: ../plugins/xkb/xkb-plugin.c:1592
 msgid "Handle keyboard layouts"
-msgstr "Hantera tangentbordsupplägg"
+msgstr "Hantera tangentbordslayouter"
 
 #: ../plugins/wincmd.c:216
 msgid "Left click to iconify all windows.  Middle click to shade them."
 msgstr ""
-"Vänsterklick för att minimera alla fönster.  Mittklick för att rulla upp."
+"Vänsterklicka för att minimera alla fönster. Mittenklicka för att rulla upp "
+"dem."
 
 #: ../plugins/wincmd.c:254 ../plugins/wincmd.c:264
 msgid "Minimize All Windows"
@@ -908,16 +906,15 @@ msgstr "Minimera alla fönster"
 # crazy mode? =)
 #: ../plugins/wincmd.c:256
 msgid "Alternately iconify/shade and raise"
-msgstr "Altenera mellan minimera/rulla upp och återställ"
+msgstr "Växla mellan att minimera/rulla upp och höja fönstren"
 
 #: ../plugins/wincmd.c:265
 msgid ""
 "Sends commands to all desktop windows.\n"
 "Supported commands are 1) iconify and 2) shade"
 msgstr ""
-"Skickar kommando till alla fönster på skrivbordet.\n"
-"Tillgängliga kommandon 1) hantera minimering/maximering 2) hantera "
-"upprullning/nedrullning"
+"Skickar kommandon till alla skrivbordsfönster.\n"
+"Kommandona 1) minimera och 2) rulla upp stöds"
 
 #: ../plugins/dirmenu.c:213
 msgid "Open in _Terminal"
@@ -933,7 +930,7 @@ msgstr "Katalog"
 
 #: ../plugins/dirmenu.c:358
 msgid "Label"
-msgstr "Ettikett"
+msgstr "Etikett"
 
 #: ../plugins/dirmenu.c:366
 msgid "Browse directory tree via menu (Author = PCMan)"
@@ -945,15 +942,15 @@ msgstr "Temperaturövervakning"
 
 #: ../plugins/thermal/thermal.c:567
 msgid "Normal color"
-msgstr "Alternativ färg"
+msgstr "Normal färg"
 
 #: ../plugins/thermal/thermal.c:568
 msgid "Warning1 color"
-msgstr "Laddningsfärg 1"
+msgstr "Varningsfärg 1"
 
 #: ../plugins/thermal/thermal.c:569
 msgid "Warning2 color"
-msgstr "Laddningsfärg 1"
+msgstr "Varningsfärg 2"
 
 #: ../plugins/thermal/thermal.c:570
 msgid "Automatic sensor location"
@@ -969,25 +966,24 @@ msgstr "Automatisk temperaturnivå"
 
 #: ../plugins/thermal/thermal.c:573
 msgid "Warning1 temperature"
-msgstr "Varning1 temperatur"
+msgstr "Temperatur för varning 1"
 
 #: ../plugins/thermal/thermal.c:574
 msgid "Warning2 temperature"
-msgstr "Varning2 temperatur"
+msgstr "Temperatur för varning 2"
 
 #: ../plugins/thermal/thermal.c:584
 msgid "Display system temperature"
 msgstr "Visa systemtemperatur"
 
 #: ../plugins/cpufreq/cpufreq.c:283
-#, fuzzy
 #| msgid "CPUFreq frontend"
 msgid "CPUFreq not supported"
-msgstr "Gränssnittt till CPUFreq"
+msgstr "CPUFreq stöds inte"
 
 #: ../plugins/cpufreq/cpufreq.c:292
 msgid "   Frequency"
-msgstr ""
+msgstr "   Frekvens"
 
 #: ../plugins/cpufreq/cpufreq.c:356
 #, c-format
@@ -996,26 +992,27 @@ msgid ""
 "Governor: %s"
 msgstr ""
 "Frekvens: %d MHz\n"
-"Profil: %s"
+"Regulator: %s"
 
 #: ../plugins/cpufreq/cpufreq.c:432
 msgid "CPUFreq frontend"
-msgstr "Gränssnittt till CPUFreq"
+msgstr "Gränssnitt till CPUFreq"
 
 #: ../plugins/cpufreq/cpufreq.c:433
-#, fuzzy
 msgid "Display CPU frequency and allow one to change governors and frequency"
-msgstr "Visar och redigerar CPU-profil och -frekvens"
+msgstr ""
+"Visa processorfrekvens och låt användaren ändra frekvensregulator och "
+"frekvens"
 
 #: ../plugins/volumealsa/volumealsa.c:247
 msgid "ALSA (or pulseaudio) had a problem. Please check the lxpanel logs."
 msgstr "ALSA (eller Pulseaudio) stötte på problem. Kika på lxpanels loggar."
 
 #: ../plugins/volumealsa/volumealsa.c:615
-#, fuzzy, c-format
+#, c-format
 #| msgid "Volume"
 msgid "Volume: %d%%"
-msgstr "Volym"
+msgstr "Volym: %d%%"
 
 #: ../plugins/volumealsa/volumealsa.c:703
 msgid ""
@@ -1039,11 +1036,11 @@ msgstr "Volymkontroll"
 
 #: ../plugins/volumealsa/volumealsa.c:1331
 msgid "Line"
-msgstr "Rad"
+msgstr "Linje"
 
 #: ../plugins/volumealsa/volumealsa.c:1331
 msgid "LineOut"
-msgstr "Linje ut"
+msgstr "Linjeutgång"
 
 #: ../plugins/volumealsa/volumealsa.c:1331
 msgid "Front"
@@ -1055,17 +1052,16 @@ msgstr "Surround"
 
 #: ../plugins/volumealsa/volumealsa.c:1331
 msgid "Speaker+LO"
-msgstr "Högtalare + Linje ut"
+msgstr "Högtalare + linjeutgång"
 
 #: ../plugins/volumealsa/volumealsa.c:1332
-#, fuzzy
 #| msgid "Speaker+LO"
 msgid "Speaker"
-msgstr "Högtalare + Linje ut"
+msgstr "Högtalare"
 
 #: ../plugins/volumealsa/volumealsa.c:1332
 msgid "Beep"
-msgstr ""
+msgstr "Pipljud"
 
 #: ../plugins/volumealsa/volumealsa.c:1371
 msgid "default"
@@ -1091,15 +1087,15 @@ msgstr "Klicka för volymjusterare"
 #: ../plugins/volumealsa/volumealsa.c:1467
 #: ../plugins/volumealsa/volumealsa.c:1472
 msgid "Click to select, then press a mouse button"
-msgstr ""
+msgstr "Klicka för att välja och tryck sedan på en musknapp"
 
 #: ../plugins/volumealsa/volumealsa.c:1466
 msgid "Click for Toggle Mute"
-msgstr "Klicka för att dämpa"
+msgstr "Klicka för att slå av eller på ljudet"
 
 #: ../plugins/volumealsa/volumealsa.c:1471
 msgid "Click for Open Mixer"
-msgstr "Klicka för att öppna mixerapplikationen"
+msgstr "Klicka för att öppna ljudmixern"
 
 #: ../plugins/volumealsa/volumealsa.c:1476
 msgid "Hotkey for Volume Up"
@@ -1109,7 +1105,7 @@ msgstr "Snabbval för att höja volym"
 #: ../plugins/volumealsa/volumealsa.c:1480
 #: ../plugins/volumealsa/volumealsa.c:1483
 msgid "Click to select, then press a key"
-msgstr ""
+msgstr "Klicka för att välja och tryck sedan på en tangent"
 
 #: ../plugins/volumealsa/volumealsa.c:1479
 msgid "Hotkey for Volume Down"
@@ -1135,16 +1131,16 @@ msgstr "Kanal att hantera"
 
 #: ../plugins/volumealsa/volumealsa.c:1552
 msgid "Command to Open Mixer"
-msgstr "Kommando för att öppna mixer-applikation"
+msgstr "Kommando för att öppna ljudmixern"
 
 #: ../plugins/volumealsa/volumealsa.c:1567
 msgid "Launch Mixer"
-msgstr "Starta mixer-applikation"
+msgstr "Starta ljudmixern"
 
 #: ../plugins/volumealsa/volumealsa.c:1579
 #: ../plugins/volumealsa/volumealsa.c:1600
 msgid "Display and control volume"
-msgstr "Visa och kontrollera volymen"
+msgstr "Visa och styr volymen"
 
 #: ../plugins/netstat/netstat.c:183
 msgid "<Hidden Access Point>"
@@ -1156,7 +1152,7 @@ msgstr "Inga trådlösa nätverk funna i närheten"
 
 #: ../plugins/netstat/netstat.c:256
 msgid "Repair"
-msgstr "Laga"
+msgstr "Åtgärda"
 
 #: ../plugins/netstat/netstat.c:261
 msgid "Disable"
@@ -1164,11 +1160,11 @@ msgstr "Avaktivera"
 
 #: ../plugins/netstat/netstat.c:352
 msgid "Wireless Connection has no connectivity"
-msgstr "Kan inte nyttja trådlös anslutning"
+msgstr "Den trådlösa anslutningen saknar nätverksåtkomst"
 
 #: ../plugins/netstat/netstat.c:354
 msgid "Network cable is plugged out"
-msgstr "Ingen aktiv nätverksakabel"
+msgstr "Nätverkskabeln är urkopplad"
 
 #: ../plugins/netstat/netstat.c:356
 msgid "Connection has limited or no connectivity"
@@ -1272,12 +1268,12 @@ msgstr "Okänt"
 
 #: ../plugins/netstatus/netstatus-dialog.c:118
 msgid "Connection Properties"
-msgstr "Anslutningsinställningar"
+msgstr "Anslutningsegenskaper"
 
 #: ../plugins/netstatus/netstatus-dialog.c:124
 #, c-format
 msgid "Connection Properties: %s"
-msgstr "Anslutningsinställningar: %s"
+msgstr "Anslutningsegenskaper: %s"
 
 #: ../plugins/netstatus/netstatus-dialog.c:137
 #, c-format
@@ -1356,11 +1352,10 @@ msgid "The interface name"
 msgstr "Gränssnittets namn"
 
 #: ../plugins/netstatus/netstatus-iface.c:157
-#, fuzzy
 #| msgid "State"
 msgctxt "Network"
 msgid "State"
-msgstr "Status"
+msgstr "Tillstånd"
 
 #: ../plugins/netstatus/netstatus-iface.c:158
 msgid "The interface state"
@@ -1372,7 +1367,7 @@ msgstr "Statistik"
 
 #: ../plugins/netstatus/netstatus-iface.c:167
 msgid "The interface packets/bytes statistics"
-msgstr "Gränssnittets paket/byte-statistik"
+msgstr "Gränssnittets statistik över paket och byte"
 
 #: ../plugins/netstatus/netstatus-iface.c:175
 msgid "Whether the interface is a wireless interface"
@@ -1384,7 +1379,7 @@ msgstr "Signal"
 
 #: ../plugins/netstatus/netstatus-iface.c:183
 msgid "Wireless signal strength percentage"
-msgstr "Signalstyrka för trådlöst i procent"
+msgstr "Trådlös signalstyrka i procent"
 
 #: ../plugins/netstatus/netstatus-iface.c:193
 msgid "The current error condition"
@@ -1599,10 +1594,10 @@ msgid "Sending/Receiving"
 msgstr "Skickar/Tar emot"
 
 #: ../plugins/batt/batt.c:159
-#, fuzzy, c-format
+#, c-format
 #| msgid "Battery %d: %d%% charged, %d:%02d until full"
 msgid "Battery: %d%% charged, %d:%02d until full"
-msgstr "Batteri %d: %d%% laddat, %d:%02d tills det är fullt"
+msgstr "Batteri: %d%% laddat, %d:%02d tills det är fulladdat"
 
 #: ../plugins/batt/batt.c:163
 #, c-format
@@ -1610,21 +1605,21 @@ msgid "Battery %d: %d%% charged, %d:%02d until full"
 msgstr "Batteri %d: %d%% laddat, %d:%02d tills det är fullt"
 
 #: ../plugins/batt/batt.c:178
-#, fuzzy, c-format
+#, c-format
 #| msgid "Battery %d: %d%% charged, %d:%02d left"
 msgid "Battery: %d%% charged, %d:%02d left"
-msgstr "Batteri %d: %d%% laddat, %d%02d kvar"
+msgstr "Batteri: %d%% laddat, %d:%02d kvar"
 
 #: ../plugins/batt/batt.c:182
 #, c-format
 msgid "Battery %d: %d%% charged, %d:%02d left"
-msgstr "Batteri %d: %d%% laddat, %d%02d kvar"
+msgstr "Batteri %d: %d%% laddat, %d:%02d kvar"
 
 #: ../plugins/batt/batt.c:190
-#, fuzzy, c-format
+#, c-format
 #| msgid "Battery %d: %d%% charged"
 msgid "Battery: %d%% charged"
-msgstr "Batteri %d: %d%% laddat"
+msgstr "Batteri: %d%% laddat"
 
 #: ../plugins/batt/batt.c:194
 #, c-format
@@ -1638,7 +1633,7 @@ msgid ""
 "%sEnergy full design:\t\t%5d mWh"
 msgstr ""
 "\n"
-"%sEnergy full design:\t\t%5d mWh"
+"%sEnergikapacitet enligt specifikation:\t\t%5d mWh"
 
 #: ../plugins/batt/batt.c:206
 #, c-format
@@ -1647,7 +1642,7 @@ msgid ""
 "%sEnergy full:\t\t\t%5d mWh"
 msgstr ""
 "\n"
-"%sEnergy full:\t\t\t%5d mWh"
+"%sFull energikapacitet:\t\t\t%5d mWh"
 
 #: ../plugins/batt/batt.c:208
 #, c-format
@@ -1656,7 +1651,7 @@ msgid ""
 "%sEnergy now:\t\t\t%5d mWh"
 msgstr ""
 "\n"
-"%sEnergy now:\t\t\t%5d mWh"
+"%sAktuell energi:\t\t\t%5d mWh"
 
 #: ../plugins/batt/batt.c:210
 #, c-format
@@ -1665,7 +1660,7 @@ msgid ""
 "%sPower now:\t\t\t%5d mW"
 msgstr ""
 "\n"
-"%sPower now:\t\t\t%5d mW"
+"%sAktuell effekt:\t\t\t%5d mW"
 
 #: ../plugins/batt/batt.c:213
 #, c-format
@@ -1674,7 +1669,7 @@ msgid ""
 "%sCharge full design:\t%5d mAh"
 msgstr ""
 "\n"
-"%sCharge full design:\t%5d mAh"
+"%sLaddningskapacitet enligt specifikation:\t%5d mAh"
 
 #: ../plugins/batt/batt.c:215
 #, c-format
@@ -1683,7 +1678,7 @@ msgid ""
 "%sCharge full:\t\t\t%5d mAh"
 msgstr ""
 "\n"
-"%sCharge full:\t\t\t%5d mAh"
+"%sFull laddningskapacitet:\t\t%5d mAh"
 
 #: ../plugins/batt/batt.c:217
 #, c-format
@@ -1692,7 +1687,7 @@ msgid ""
 "%sCharge now:\t\t\t%5d mAh"
 msgstr ""
 "\n"
-"%sCharge now:\t\t\t%5d mAh"
+"%sAktuell laddning:\t\t\t%5d mAh"
 
 #: ../plugins/batt/batt.c:219
 #, c-format
@@ -1701,10 +1696,10 @@ msgid ""
 "%sCurrent now:\t\t\t%5d mA"
 msgstr ""
 "\n"
-"%sCurrent now:\t\t\t%5d mA"
+"%sAktuell ström:\t\t\t%5d mA"
 
 #: ../plugins/batt/batt.c:222
-#, fuzzy, c-format
+#, c-format
 #| msgid ""
 #| "\n"
 #| "%sCurrent Voltage:\t\t%.3lf V"
@@ -1713,11 +1708,11 @@ msgid ""
 "%sVoltage now:\t\t%.3lf V"
 msgstr ""
 "\n"
-"%sCurrent Voltage:\t\t%.3lf V"
+"%sAktuell spänning:\t\t%.3lf V"
 
 #: ../plugins/batt/batt.c:259
 msgid "No batteries found"
-msgstr "Inget batteri hittat"
+msgstr "Inga batterier hittades"
 
 #: ../plugins/batt/batt.c:571 ../plugins/batt/batt.c:704
 msgid "Battery low"
@@ -1769,11 +1764,11 @@ msgstr "Visa utökad information"
 
 #: ../plugins/batt/batt.c:743
 msgid "Number of battery to monitor"
-msgstr "Antal batterier som ska övervakas"
+msgstr "Batterinummer att övervaka"
 
 #: ../plugins/batt/batt.c:744
 msgid "Don't show number of battery"
-msgstr ""
+msgstr "Visa inte batterinummer"
 
 #: ../plugins/batt/batt.c:754
 msgid "Display battery status using ACPI"
@@ -1789,7 +1784,7 @@ msgstr "Visa CapsLock"
 
 #: ../plugins/kbled/kbled.c:206
 msgid "Show NumLock"
-msgstr "VIsa NumLock"
+msgstr "Visa NumLock"
 
 #: ../plugins/kbled/kbled.c:207
 msgid "Show ScrollLock"
@@ -1805,11 +1800,11 @@ msgstr "Inga indikatorer"
 
 #: ../plugins/indicator/indicator.c:863 ../plugins/indicator/indicator.c:881
 msgid "Indicator applets"
-msgstr "Indikatorapplet"
+msgstr "Indikatorsmåprogram"
 
 #: ../plugins/indicator/indicator.c:865
 msgid "Indicator Applications"
-msgstr "Indikator för applikationer"
+msgstr "Indikator för program"
 
 #: ../plugins/indicator/indicator.c:866
 msgid "Clock Indicator"
@@ -1833,7 +1828,7 @@ msgstr "Ljudmeny"
 
 #: ../plugins/indicator/indicator.c:882
 msgid "Add indicator applets to the panel"
-msgstr "Lägg till indikatorapplets till panelen"
+msgstr "Lägg till indikatorsmåprogram i panelen"
 
 #: ../plugins/monitors/monitors.c:290
 #, c-format
@@ -1863,7 +1858,7 @@ msgstr "RAM-färg"
 
 #: ../plugins/monitors/monitors.c:750
 msgid "Show memory used by cache as free"
-msgstr ""
+msgstr "Visa minne som används av cache som ledigt"
 
 #: ../plugins/monitors/monitors.c:751
 msgid "Action when clicked (default: lxtask)"
@@ -1923,7 +1918,7 @@ msgstr "Avsluta"
 
 #: ../plugins/weather/weatherwidget.c:1254
 msgid "Weather Preferences"
-msgstr "Egenskaper för väder-instick"
+msgstr "Väderinställningar"
 
 #: ../plugins/weather/weatherwidget.c:1268
 msgid "Current Location"
@@ -1957,7 +1952,7 @@ msgstr "_Metrisk (°C)"
 
 #: ../plugins/weather/weatherwidget.c:1309
 msgid "_English (°F)"
-msgstr "_Engelsk (°F)"
+msgstr "_Amerikansk (°F)"
 
 #: ../plugins/weather/weatherwidget.c:1344
 msgid "Forecast"
@@ -2048,7 +2043,7 @@ msgstr "Söker efter \"%s\"..."
 #: ../plugins/weather/weatherwidget.c:2110
 #, c-format
 msgid "Location matches for '%s'"
-msgstr "Plats motsvarande \"%s\""
+msgstr "Platser som motsvarar ”%s”"
 
 #: ../plugins/weather/weatherwidget.c:2130
 msgid "City"
@@ -2057,7 +2052,7 @@ msgstr "Stad"
 #. This means a state, a county, a province, or similar.
 #: ../plugins/weather/weatherwidget.c:2141
 msgid "Region"
-msgstr ""
+msgstr "Region"
 
 #: ../plugins/weather/weatherwidget.c:2151
 msgid "Country"
@@ -2077,98 +2072,97 @@ msgstr "Imorgon: "
 
 #: ../plugins/weather/weather.c:415
 msgid "Weather Plugin"
-msgstr "Väder"
+msgstr "Väderinsticksmodul"
 
 #: ../plugins/weather/weather.c:416
 msgid "Show weather conditions for a location."
-msgstr "Visa väderförhållande för en plats."
+msgstr "Visa väderförhållanden för en plats."
 
 #: ../plugins/weather/yahooutil.c:53 ../plugins/weather/openweathermap.c:57
 msgid "N"
-msgstr ""
+msgstr "N"
 
 #: ../plugins/weather/yahooutil.c:54 ../plugins/weather/openweathermap.c:58
 msgid "NNE"
-msgstr ""
+msgstr "NNO"
 
 #: ../plugins/weather/yahooutil.c:55 ../plugins/weather/openweathermap.c:59
 msgid "NE"
-msgstr ""
+msgstr "NO"
 
 #: ../plugins/weather/yahooutil.c:56 ../plugins/weather/openweathermap.c:60
 msgid "ENE"
-msgstr ""
+msgstr "ONO"
 
 #: ../plugins/weather/yahooutil.c:57 ../plugins/weather/openweathermap.c:61
 msgid "E"
-msgstr ""
+msgstr "O"
 
 #: ../plugins/weather/yahooutil.c:58 ../plugins/weather/openweathermap.c:62
 msgid "ESE"
-msgstr ""
+msgstr "OSO"
 
 #: ../plugins/weather/yahooutil.c:59 ../plugins/weather/openweathermap.c:63
 msgid "SE"
-msgstr ""
+msgstr "SO"
 
 #: ../plugins/weather/yahooutil.c:60 ../plugins/weather/openweathermap.c:64
 msgid "SSE"
-msgstr ""
+msgstr "SSO"
 
 #: ../plugins/weather/yahooutil.c:61 ../plugins/weather/openweathermap.c:65
 msgid "S"
-msgstr ""
+msgstr "S"
 
 #: ../plugins/weather/yahooutil.c:62 ../plugins/weather/openweathermap.c:66
 msgid "SSW"
-msgstr ""
+msgstr "SSV"
 
 #: ../plugins/weather/yahooutil.c:63 ../plugins/weather/openweathermap.c:67
 msgid "SW"
-msgstr ""
+msgstr "SV"
 
 #: ../plugins/weather/yahooutil.c:64 ../plugins/weather/openweathermap.c:68
 msgid "WSW"
-msgstr ""
+msgstr "VSV"
 
 #: ../plugins/weather/yahooutil.c:65 ../plugins/weather/openweathermap.c:69
 msgid "W"
-msgstr ""
+msgstr "V"
 
 #: ../plugins/weather/yahooutil.c:66 ../plugins/weather/openweathermap.c:70
 msgid "WNW"
-msgstr ""
+msgstr "VNV"
 
 #: ../plugins/weather/yahooutil.c:67 ../plugins/weather/openweathermap.c:71
 msgid "NW"
-msgstr ""
+msgstr "NV"
 
 #: ../plugins/weather/yahooutil.c:68 ../plugins/weather/openweathermap.c:72
 msgid "NNW"
-msgstr ""
+msgstr "NNV"
 
 #: ../plugins/weather/yahooutil.c:1094
 msgid "Yahoo! Weather"
-msgstr ""
+msgstr "Yahoo! Weather"
 
 #: ../plugins/weather/openweathermap.c:472
 msgid "Mph"
-msgstr ""
+msgstr "mph"
 
 #: ../plugins/weather/openweathermap.c:472
 msgid "m/s"
-msgstr ""
+msgstr "m/s"
 
 #: ../plugins/weather/openweathermap.c:642
 msgid "m"
-msgstr ""
+msgstr "m"
 
 #: ../plugins/weather/openweathermap.c:1058
 msgid "OpenWeatherMap"
-msgstr ""
+msgstr "OpenWeatherMap"
 
 #, fuzzy
-#~| msgid "State"
 #~ msgctxt "Politics"
 #~ msgid "State"
 #~ msgstr "Status"
