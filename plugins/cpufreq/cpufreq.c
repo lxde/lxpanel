@@ -104,7 +104,8 @@ static void
 get_governors(cpufreq *cf){
     FILE *fp;
     GList *l;
-    char buf[ 100 ], sstmp [ 256 ], c, bufl = 0;
+    char buf[ 100 ], sstmp [ 256 ], bufl = 0;
+    int c;
 
     g_list_free(cf->governors);
     cf->governors = NULL;
@@ -191,7 +192,8 @@ static GtkWidget *
 frequency_menu(cpufreq *cf){
     FILE *fp;
     Param* param;
-    char buf[ 100 ], sstmp [ 256 ], c, bufl = 0;
+    char buf[ 100 ], sstmp [ 256 ], bufl = 0;
+    int c;
 
     snprintf(sstmp, sizeof(sstmp), "%s/%s", cf->cpus->data, SCALING_AFREQ);
 
